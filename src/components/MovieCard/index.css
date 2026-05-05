@@ -1,0 +1,20 @@
+.movie-detail-container {
+  box-align: #e6e2e2;
+  box-shadow: 2px 2px 3px 2px;
+  padding: 10px;
+  list-style-type: none;
+}
+
+.movie-btn {
+  background-color: #5ca1fa;
+  padding: 5px;
+  border: none;
+  border-radius: 3px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.poster-image {
+  width: 100%;
+  height: 30%;
+}

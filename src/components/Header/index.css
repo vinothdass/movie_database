@@ -1,0 +1,40 @@
+.header-container {
+  width: 800px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-list {
+  list-style-type: none;
+}
+
+.header-btn {
+  background-color: #56aef7;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.header-btn:hover {
+  background-color: #0b8cf7;
+}
+
+.header-main-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.search-element {
+  padding: 5px;
+  outline: none;
+  font-size: 18px;
+  border-radius: 3px;
+  border: 1px solid #000;
+}
